@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Placar de Volêi</title>
+</head>
+<body>
+    <main>
+        <div class="container">
+            <div class="placar">
+                <h3 class="time-titulo">TIME 1</h3>
+                <p id="time1-placar">0</p>
+                <div class="acresentar-diminuir">
+                    <button  onclick="acrescentarTime1()">+1</button>
+                    <button onclick="diminuirTime1()">-1</button>
+                </div>
+                <div class="sets">
+                    <a href="" id="set-time1">0</a>
+                </div>
+            </div>
+            <div class="placar">
+                <h3 class="time-titulo">TIME 2</h3>
+                <p id="time2-placar">0</p>
+                <div class="acresentar-diminuir">
+                    <button onclick="acrescentarTime2()">+1</button>
+                    <button onclick="diminuirTime2()">-1</button>
+                </div>
+                <div class="sets">
+                    <a href="" id="set-time2">0</a>
+                </div>
+            </div>
+            <button id="zerar" onclick="zerar()">ZERAR</button>
+        </div>
+    </main>
+<script src="script.js"></script>
+</body>
+</html>
